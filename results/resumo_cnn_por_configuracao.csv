@@ -1,0 +1,12 @@
+config,arm,n,val_mean,val_sd,min_por_semente,params
+vit_small_patch14_dinov2_ft_sched_alt,F,3,0.4394,0.0062,27.3044,21629985
+vit_small_patch14_dinov2_ft_sched_main,F-main (Samuel),3,0.4415,0.0074,28.4508,21629985
+resnet50_ft_sched_alt,D,3,0.4638,0.0086,29.9186,23514209
+vit_small_patch14_dinov2_ft_sched_none,F,3,0.4665,0.0058,26.6929,21629985
+resnet50_ft_sched_main,B,3,0.4699,0.0155,25.759,23514209
+resnet50_ft_const_main,E,3,0.4699,0.0071,26.8377,23514209
+resnet50_ft_sched_none,D,3,0.4793,0.0112,29.7415,23514209
+resnet50_ft_diff_main,E,3,0.4796,0.0125,26.8653,23514209
+radimagenet_ft_sched_alt,C,3,0.5314,0.0053,26.5349,23514209
+radimagenet_ft_sched_none,C,3,0.6011,0.0023,26.4749,23514209
+resnet50_probe_none,A,3,0.6836,0.004,8.906,6177
