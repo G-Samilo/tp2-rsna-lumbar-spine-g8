@@ -20,7 +20,7 @@ scripts/        versoes_para_requirements.py
 ## Dados (nao incluidos)
 - Competicao: https://www.kaggle.com/competitions/rsna-2024-lumbar-spine-degenerative-classification (aceitar as regras na pagina).
 - Recortes 2.5D (3 cortes adjacentes, 128x128, centrados na coordenada anotada; 48.692 recortes de 1.974 exames): gerados
-  pelo notebook <<NOTEBOOK_RECORTES>> e publicados como Dataset do Kaggle `tp2-g8-crops` (<<LINK_DATASET_CROPS>>).
+  pelo notebook <<NOTEBOOK_RECORTES>> e publicados como Dataset do Kaggle `tp2-g8-crops` [(<<LINK_DATASET_CROPS>>)](https://www.kaggle.com/datasets/samuelbritodasilva/tp2-g8-crops).
 - Particao por exame: `data/split_g8.csv` (1.382 / 198 / 395 exames; SHA-256 em data/README.md).
 - Os rotulos do teste oficial nao sao publicos: a avaliacao interna usa os 395 exames de teste da particao acima;
   a nota oficial (privada) vem da submissao tardia (ver `comprovantes_kaggle/`).
