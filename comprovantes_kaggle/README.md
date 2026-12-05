@@ -1,8 +1,8 @@
 # Comprovantes da submissao tardia (Late Submission) no Kaggle
 
 Competicao: RSNA 2024 Lumbar Spine Degenerative Classification. Metrica: log loss ponderada (menor e melhor).
-Notebook de submissao (Leticia, CPU, sem internet): <<LINK_NOTEBOOK_SUBMISSAO>>  (versao 1 = baseline trivial; versao 2 = DINOv2)
-Copia do notebook: `notebooks/submissao_kaggle.ipynb` <<COPIAR_O_IPYNB_AQUI>>
+Notebook de submissao (Leticia, CPU, sem internet): https://www.kaggle.com/code/leticiasxs/tp2-g8-submissao (versao 1 = baseline trivial; versao 2 = DINOv2)
+Copias do notebook: `notebooks/submissao_kaggle_v1_baseline_trivial.ipynb` e `notebooks/submissao_kaggle_v2_dinov2.ipynb`
 
 | Submissao | Public | Private | Comprovante |
 |---|---|---|---|
