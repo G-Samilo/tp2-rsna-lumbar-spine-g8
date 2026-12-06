@@ -20,7 +20,7 @@ scripts/        versoes_para_requirements.py
 ## Dados (nao incluidos)
 - Competicao: https://www.kaggle.com/competitions/rsna-2024-lumbar-spine-degenerative-classification (aceitar as regras na pagina).
 - Recortes 2.5D (3 cortes adjacentes, 128x128, centrados na coordenada anotada; 48.692 recortes de 1.974 exames): gerados
-  pelo notebook <<NOTEBOOK_RECORTES>> e publicados como Dataset do Kaggle `tp2-g8-crops` [(<<LINK_DATASET_CROPS>>)](https://www.kaggle.com/datasets/samuelbritodasilva/tp2-g8-crops).
+  pelo notebook <<NOTEBOOK_RECORTES>> e publicados como Dataset do Kaggle `tp2-g8-crops` https://www.kaggle.com/datasets/samuelbritodasilva/tp2-g8-crops.
 - Particao por exame: `data/split_g8.csv` (1.382 / 198 / 395 exames; SHA-256 em data/README.md).
 - Os rotulos do teste oficial nao sao publicos: a avaliacao interna usa os 395 exames de teste da particao acima;
   a nota oficial (privada) vem da submissao tardia (ver `comprovantes_kaggle/`).
@@ -35,7 +35,7 @@ scripts/        versoes_para_requirements.py
    A (probe CNN) | B (ajuste fino CNN, cosseno, aumento main) | C (aumento no RadImageNet) | D (aumento na CNN ImageNet) |
    E (ajuste fino na CNN: const e diff) | F (aumento no DINOv2). Sementes 0, 1 e 2; 10 epocas; lote 64.
    O notebook confere o hash do split e para se for diferente. ~9 min (probe) a ~30 min (ajuste fino) por semente na T4.
-3. Tabelas, intervalos de confianca e testes pareados: <<NOTEBOOK_TABELAS>>. Figuras de explicabilidade: <<NOTEBOOK_EXPLICABILIDADE>>.
+3. Tabelas, intervalos de confianca e testes pareados: <<NOTEBOOK_TABELAS>>. Figuras de explicabilidade: https://www.kaggle.com/code/samuelbritodasilva/tp2-g8-explicabilidade.
 4. Dependencias com versoes: `requirements.txt` (gerado de `versoes_bibliotecas.csv`, gravado ao fim de cada execucao do g8_runs.ipynb).
 
 As execuções A–F foram rodadas em versões sucessivas do g8_runs.ipynb; as diferenças entre elas não afetam o treino (posição da variável DEBUG, ARMs adicionadas e registro das versões das bibliotecas, incluído depois). O notebook do repositório é a versão final.
