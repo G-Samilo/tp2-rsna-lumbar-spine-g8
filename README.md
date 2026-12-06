@@ -38,6 +38,8 @@ scripts/        versoes_para_requirements.py
 3. Tabelas, intervalos de confianca e testes pareados: <<NOTEBOOK_TABELAS>>. Figuras de explicabilidade: <<NOTEBOOK_EXPLICABILIDADE>>.
 4. Dependencias com versoes: `requirements.txt` (gerado de `versoes_bibliotecas.csv`, gravado ao fim de cada execucao do g8_runs.ipynb).
 
+As execuções A–F foram rodadas em versões sucessivas do g8_runs.ipynb; as diferenças entre elas não afetam o treino (posição da variável DEBUG, ARMs adicionadas e registro das versões das bibliotecas, incluído depois). O notebook do repositório é a versão final.
+
 Os caminhos `/kaggle/...` sao os do ambiente padrao do Kaggle. Sementes fixas no codigo (`--seed`).
 
 ## Uso de IA generativa
