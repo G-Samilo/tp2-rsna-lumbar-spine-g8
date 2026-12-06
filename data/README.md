@@ -2,7 +2,7 @@
 
 Particao por exame (study_id) congelada pelo grupo e arquivos de auditoria dos dados. Os DICOMs e o `crops.npy` **nao** ficam no repositorio (ver o README principal).
 
-Origem: Dataset do Kaggle `g8-split-fixo` (https://www.kaggle.com/datasets/luisfeelippe/g8-split-fixo), gerado pelo Luis no notebook https://www.kaggle.com/code/luisfeelippe/notebook9d45d137fc.
+Origem: Dataset do Kaggle `g8-split-fixo` (https://www.kaggle.com/datasets/luisfeelippe/g8-split-fixo), gerado pelo notebook `notebooks/01_auditoria_dicom_e_split.ipynb` deste repositório (o link do notebook no Kaggle é privado; o arquivo no repositório é a versão de referência).
 
 ## Arquivos
 
