@@ -27,7 +27,7 @@ scripts/        versoes_para_requirements.py
 
 ## Pesos treinados
 `best.pt`, `config.json`, `log.csv` e `preds.csv` por execucao: https://www.kaggle.com/datasets/gsamilo/g8-tp2-pesos (ResNet50 ImageNet, RadImageNet e DINOv2 - ablacoes),
-<<LINK_PESOS_SAMUEL>>, https://www.kaggle.com/code/leticiasxs/notebook512d8dfdd1/output (linear probe dos ViTs congelados: DINOv2 e ViT supervisionado; codigo em notebooks/extratores_congelados_probe.ipynb). Nomes: `<modelo>_<modo>_<ft>_<aug>_s<semente>`, ex. `vit_small_patch14_dinov2_ft_sched_main_s1`.
+<<LINK_PESOS_SAMUEL>>, https://www.kaggle.com/datasets/leticiasxs/g8-tp2-pesos-probe-leticia (linear probe dos ViTs congelados: DINOv2 e ViT supervisionado, 6 execucoes; codigo em notebooks/extratores_congelados_probe.ipynb). Nomes: `<modelo>_<modo>_<ft>_<aug>_s<semente>`, ex. `vit_small_patch14_dinov2_ft_sched_main_s1`.
 
 ## Como reproduzir (Kaggle, GPU T4, internet ligada)
 1. Aceite as regras da competicao e adicione como Input: `tp2-g8-crops`, o Dataset do split e um Dataset com `src/train.py` e `src/augment.py`.
