@@ -12,7 +12,7 @@ src/                   augment.py (politicas none/main/alt) e train.py (treino c
 notebooks/             g8_runs.ipynb (execucoes A-F no Kaggle; Gabriel)
                        tp2-g8-gerar-recortes, tp2-g8-treino-radimagenet, tp2-g8-dinov2-ft, tp2-g8-dinov2-ablacao-ft, tp2-g8-explicabilidade (Samuel)
                        extratores_congelados_probe, submissao_kaggle_v1_baseline_trivial, submissao_kaggle_v2_dinov2 (Leticia)
-                       <<notebooks do Luis: split e tabelas>>
+                       01_auditoria_dicom_e_split.ipynb, 02_regenerar_tabelas.ipynb, README_analise_estatistica.md, tp2_baselines_tp1.py, tp2_estratificada.py, tp2_tabela_principal.py (Luis)
 data/                  split_g8.csv (particao por exame, com SHA-256) e arquivos de auditoria - ver data/README.md
 results/               resumo_cnn_execucoes.csv, resumo_cnn_por_configuracao.csv (validacao, 3 sementes)
 figures/               grade visual de aumentos e figuras do artigo
@@ -46,7 +46,7 @@ Os Datasets de pesos foram copiados das saidas dos notebooks de cada autor, sem 
    E (ajuste fino na CNN: const e diff) | F (aumento no DINOv2, `--lr 2e-5`). Sementes 0, 1 e 2; 10 epocas; lote 64.
    A ARM C precisa dos pesos originais do RadImageNet (`ResNet50.pt`, do repositorio oficial https://github.com/BMEII-AI/RadImageNet) como Dataset de Input.
    O notebook confere o hash do split e para se for diferente. ~9 min (probe) a ~30 min (ajuste fino) por semente na T4.
-3. Tabelas, intervalos de confianca e testes pareados: <<NOTEBOOK_TABELAS>>. Figuras de explicabilidade: `notebooks/tp2-g8-explicabilidade.ipynb` (https://www.kaggle.com/code/samuelbritodasilva/tp2-g8-explicabilidade).
+3. Tabelas, intervalos de confianca e testes pareados: `notebooks/02_regenerar_tabelas.ipynb`. Figuras de explicabilidade: `notebooks/tp2-g8-explicabilidade.ipynb` (https://www.kaggle.com/code/samuelbritodasilva/tp2-g8-explicabilidade).
 4. Dependencias com versoes: `requirements.txt` (gerado de `versoes_bibliotecas.csv`, gravado ao fim de cada execucao do g8_runs.ipynb).
 
 As execucoes A-F foram rodadas em versoes sucessivas do g8_runs.ipynb; as diferencas entre elas nao afetam o treino (posicao da variavel DEBUG, ARMs adicionadas e registro das versoes das bibliotecas, incluido depois). O notebook do repositorio e a versao final.
