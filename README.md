@@ -4,7 +4,7 @@ Transferencia de aprendizado, aumento de dados e explicabilidade para graduar es
 (5 condicoes x 5 niveis, 3 graus: Normal/Leve, Moderado, Grave). Continuacao do baseline classico do TP1:
 https://github.com/luisfeelippe/tp1-rsna-lumbar-spine-g8
 
-Autores: Gabriel Samilo Pinto de Oliveira, Samuel Brito da Silva, Luis Felipe Xavier Falcao (UniCatolica Quixada).
+Autores: Gabriel Samilo Pinto de Oliveira, Samuel Brito da Silva, Luis Felipe Xavier Falcao, Maria Leticia Pimentel Carlos (UniCatolica Quixada).
 
 ## Estrutura
 ```
@@ -13,7 +13,7 @@ notebooks/      g8_runs.ipynb (execucoes A-F no Kaggle) + <<INCLUIR os notebooks
 data/           split_g8.csv (particao por exame, com SHA-256) - ver data/README.md
 results/        resumo_cnn_execucoes.csv, resumo_cnn_por_configuracao.csv (validacao, 3 sementes)
 figures/        grade visual de aumentos e figuras do artigo
-comprovantes_kaggle/   comprovantes da submissao tardia (baseline trivial e DINOv2 + localizador)
+comprovantes_kaggle/   comprovantes da submissao tardia (baseline trivial e DINOv2 + localizador); notebook: https://www.kaggle.com/code/leticiasxs/tp2-g8-submissao
 scripts/        versoes_para_requirements.py
 ```
 
@@ -27,7 +27,7 @@ scripts/        versoes_para_requirements.py
 
 ## Pesos treinados
 `best.pt`, `config.json`, `log.csv` e `preds.csv` por execucao: <<LINK_PESOS_GABRIEL>> (ResNet50 ImageNet, RadImageNet e DINOv2 - ablacoes),
-<<LINK_PESOS_SAMUEL>>, <<LINK_PESOS_LETICIA>>. Nomes: `<modelo>_<modo>_<ft>_<aug>_s<semente>`, ex. `vit_small_patch14_dinov2_ft_sched_main_s1`.
+<<LINK_PESOS_SAMUEL>>, https://www.kaggle.com/code/leticiasxs/notebook512d8dfdd1/output (linear probe dos ViTs congelados: DINOv2 e ViT supervisionado; codigo em notebooks/extratores_congelados_probe.ipynb). Nomes: `<modelo>_<modo>_<ft>_<aug>_s<semente>`, ex. `vit_small_patch14_dinov2_ft_sched_main_s1`.
 
 ## Como reproduzir (Kaggle, GPU T4, internet ligada)
 1. Aceite as regras da competicao e adicione como Input: `tp2-g8-crops`, o Dataset do split e um Dataset com `src/train.py` e `src/augment.py`.
