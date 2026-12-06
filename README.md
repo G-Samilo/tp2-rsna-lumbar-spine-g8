@@ -26,7 +26,7 @@ scripts/        versoes_para_requirements.py
   a nota oficial (privada) vem da submissao tardia (ver `comprovantes_kaggle/`).
 
 ## Pesos treinados
-`best.pt`, `config.json`, `log.csv` e `preds.csv` por execucao: <<LINK_PESOS_GABRIEL>> (ResNet50 ImageNet, RadImageNet e DINOv2 - ablacoes),
+`best.pt`, `config.json`, `log.csv` e `preds.csv` por execucao: https://www.kaggle.com/datasets/gsamilo/g8-tp2-pesos (ResNet50 ImageNet, RadImageNet e DINOv2 - ablacoes),
 <<LINK_PESOS_SAMUEL>>, https://www.kaggle.com/code/leticiasxs/notebook512d8dfdd1/output (linear probe dos ViTs congelados: DINOv2 e ViT supervisionado; codigo em notebooks/extratores_congelados_probe.ipynb). Nomes: `<modelo>_<modo>_<ft>_<aug>_s<semente>`, ex. `vit_small_patch14_dinov2_ft_sched_main_s1`.
 
 ## Como reproduzir (Kaggle, GPU T4, internet ligada)
